@@ -21,6 +21,8 @@ npm run build
 
 编辑 `src/data/trips.json`。每个旅程包括路线坐标和停留点，后续可以替换成 API 或从博客内容生成。
 
+路线坐标使用 `[longitude, latitude]` 数组，停留点额外记录日期、类型、描述和坐标。可选的 `articleUrl` 字段用于把旅程链接回博客文章。当前地图使用 MapLibre GL JS 和 OpenFreeMap 样式，远程底图不可用时会自动显示 SVG 兜底地图。
+
 ## 规划
 
 - 第一阶段使用本地 JSON 和 SVG 地图，确保页面结构与交互先稳定。
