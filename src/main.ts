@@ -175,7 +175,6 @@ function bindEvents() {
   document.querySelectorAll<HTMLElement>('[data-play]').forEach((button) => button.addEventListener('click', startPlayback))
   document.querySelectorAll<HTMLElement>('[data-reset]').forEach((button) => button.addEventListener('click', () => { activeStop = 0; playing = false; render() }))
   document.querySelectorAll<HTMLElement>('[data-all-play]').forEach((button) => button.addEventListener('click', startPlayback))
-  document.querySelectorAll<HTMLElement>('[data-reset]').forEach((button) => button.addEventListener('click', () => render()))
 }
 
 render()
